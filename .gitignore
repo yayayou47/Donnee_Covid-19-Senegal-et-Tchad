@@ -2,3 +2,7 @@
 __pycache__/
 .~lock.*#
 *.pyc
+
+# Sorties de to_csv des scripts Tchad (copies de Data8222/Data_Tchad82022.csv)
+/Data_Tchad
+/Data_Tchad[0-9]*
